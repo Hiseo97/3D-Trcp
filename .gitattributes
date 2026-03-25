@@ -1,0 +1,45 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Unity YAML files - prevent merge conflicts
+*.meta merge=unityyamlmerge eol=lf
+*.unity merge=unityyamlmerge eol=lf
+*.prefab merge=unityyamlmerge eol=lf
+*.asset merge=unityyamlmerge eol=lf
+*.anim merge=unityyamlmerge eol=lf
+*.controller merge=unityyamlmerge eol=lf
+*.physicsMaterial2D merge=unityyamlmerge eol=lf
+*.physicsMaterial merge=unityyamlmerge eol=lf
+*.mask merge=unityyamlmerge eol=lf
+*.mat merge=unityyamlmerge eol=lf
+*.overrideController merge=unityyamlmerge eol=lf
+*.lighting merge=unityyamlmerge eol=lf
+*.rendertexture merge=unityyamlmerge eol=lf
+*.spriteatlas merge=unityyamlmerge eol=lf
+
+# Binary files - no diff/merge
+*.fbx binary
+*.FBX binary
+*.obj binary
+*.OBJ binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.bmp binary
+*.tga binary
+*.tif binary
+*.tiff binary
+*.psd binary
+*.mp3 binary
+*.ogg binary
+*.wav binary
+*.mp4 binary
+*.mov binary
+*.avi binary
+*.ttf binary
+*.otf binary
+*.dll binary
+*.zip binary
+*.7z binary
+*.gz binary
